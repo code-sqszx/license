@@ -1,0 +1,12 @@
+{
+  "issued": "2026-12-21T12:44:55Z",
+  "kind": "endpoints",
+  "revoked_urls": [
+    "https://raw.githubusercontent.com/code-sqszx/license/main/revoked.json"
+  ],
+  "serial": 1,
+  "sig": "QJvV9lIeoXbgUcSNHAFq7mQN0uqIvUYsYgByf/D7Ykza64WDj3VQwhUV+2+l7biGDcoGybhfqF5M+kmrVdxGBA==",
+  "workers": [
+    "https://app-gate.sqszx01.workers.dev"
+  ]
+}
